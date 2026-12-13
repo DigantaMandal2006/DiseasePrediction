@@ -1,6 +1,6 @@
-# CodeAlpha_DiseasePrediction
+# DiseasePrediction
 
-CodeAlpha Machine Learning Task 4: Disease Prediction from Medical Data.
+ Disease Prediction from Medical Data.
 
 Classify breast tumors as benign or malignant using SVM, Logistic Regression, Random Forest and XGBoost. Educational demonstration only, not a clinical diagnosis tool.
 
