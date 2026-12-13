@@ -41,10 +41,7 @@ See reports/RESULTS.md for actual results. Model selection across candidates can
 ## Prediction inputs
 Use exactly the 30 feature columns shown in data/example_input.csv. Column order is restored automatically. Extra/missing columns, nonnumeric values, infinity, negative values and entirely blank rows are rejected. Numeric blanks are imputed using fitted training medians. Measurements must match dataset definitions and units. Example inputs come from the held-out split, not an independent population. Model probability scores are not calibrated clinical risk estimates.
 
-## Reproducibility and limitations
-See reports/environment.txt for exact versions used. Reinstall matching versions or retrain if artifact loading fails. Only load trusted joblib files. If XGBoost is missing, the script explicitly reports its omission and runs three models; install requirements for the complete comparison.
 
-Small historical dataset, single test split, no prospective, external or subgroup validation. Does not predict future disease onset or diagnose from general symptoms. False negatives matter: malignant classified as benign. Clinical use would need independent validation, calibration and appropriate oversight.
 
 ## Sources
 - UCI: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
